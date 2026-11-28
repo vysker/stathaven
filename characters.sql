@@ -9,9 +9,10 @@ INSERT INTO character (id, name, nickname, player, icon_path) VALUES
 
     (7, 'Deathwalker', 'Kiora', 'Wiebe', 'deathwalker.png'),
     (8, 'Pyroclast', 'Johnny Blaze', 'Wiebe', 'pyroclast.png'),
+    (9, 'Deathwalker', 'Johnny Deathwalker', 'Wiebe', 'deathwalker.png'),
 
-    (9, 'Blinkblade', 'Twink', 'Peter', 'blinkblade.png'),
-    (10, 'Trapper', 'Ted Kazinski', 'Peter', 'trapper.png'),
-    (11, 'Pain Conduit', 'T Pain', 'Peter', 'pain_conduit.png'),
-    (12, 'Metal Mosaic', 'Drildo', 'Peter', 'metal_mosaic.png')
+    (10, 'Blinkblade', 'Twink', 'Peter', 'blinkblade.png'),
+    (11, 'Trapper', 'Ted Kazinski', 'Peter', 'trapper.png'),
+    (12, 'Pain Conduit', 'T Pain', 'Peter', 'pain_conduit.png'),
+    (13, 'Metal Mosaic', 'Drildo', 'Peter', 'metal_mosaic.png')
 ;
