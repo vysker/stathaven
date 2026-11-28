@@ -35,7 +35,7 @@ WITH scored AS (
   SELECT
     ss.session_id,
     s.win,
-    ch.name AS character_name,
+    ch.nickname AS character_name,
     ch.icon_path AS character_icon_path,
     ss.end_level,
     ss.enemies_killed,
@@ -145,8 +145,8 @@ GROUP BY c.id;
 
 CREATE VIEW IF NOT EXISTS best_buddies AS
 SELECT 
-    c1.name AS character,
-    c2.name AS buddy,
+    c1.nickname AS character,
+    c2.nickname AS buddy,
     COUNT(*) AS shared_sessions
 FROM session_stats ss1
 JOIN session_stats ss2 
@@ -159,7 +159,7 @@ ORDER BY shared_sessions DESC;
 
 CREATE VIEW IF NOT EXISTS basic_character_stats AS
 SELECT
-  c.name as character,
+  c.nickname AS character,
   COUNT(ss.session_id) AS sessions_played,
   SUM(ss.enemies_killed) AS total_kills,
   SUM(ss.damage_done) AS total_dmg_done,

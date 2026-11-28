@@ -56,7 +56,7 @@
             title: 'Median Damage',
             alias: 'median_damage',
             description: 'Character median damage across the whole campaign',
-            sql: 'SELECT name AS character, median_damage_done FROM median_damage'
+            sql: 'SELECT nickname AS character, median_damage_done FROM median_damage'
         },
     });
 
@@ -338,7 +338,7 @@
     }
 
     const stathaven = function() {
-        const result = runQuery(`SELECT DISTINCT name, icon_path FROM character`);
+        const result = runQuery(`SELECT DISTINCT nickname, icon_path FROM character`);
         result.rows.forEach(row => globalThis.characterNameToIconPath[row[0]] = './assets/' + row[1]);
 
         renderNavMenu();
